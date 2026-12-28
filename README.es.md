@@ -24,11 +24,11 @@ Construyo sistemas que le sacan trabajo manual a un negocio: consultas que llega
 ## Proyectos destacados
 
 <p align="center">
-<a href="#lexinton-crm"><img src="assets/card-crm-es.webp" alt="CRM Lexinton. En producción, inmobiliaria. Más de 3.500 consultas sin carga manual." width="410"></a>
-<a href="#zizu"><img src="assets/card-zizu-es.webp" alt="Zizu. En producción, delivery. 4 pantallas y un mismo pedido, en vivo." width="410"></a>
-<a href="#kontaktu"><img src="assets/card-kontaktu-es.webp" alt="Kontaktu.ai. Entregado, startup española. 18 tools que un agente de IA puede pedir." width="410"></a>
-<a href="#tomanota"><img src="assets/card-tomanota-es.webp" alt="TomaNota. En producción, producto propio. 0 precios puestos por la IA: los calcula el servidor." width="410"></a>
-<a href="#tasador-rag"><img src="assets/card-tasador-es.webp" alt="Tasador. Código público, datos reales. 1 a 2 minutos por tasación, en vez de una hora o más." width="410"></a>
+<a href="#lexinton-crm"><img src="assets/card-crm-es.webp" alt="CRM Lexinton. En producción, inmobiliaria. Más de 3.500 consultas sin carga manual." width="360"></a>
+<a href="#zizu"><img src="assets/card-zizu-es.webp" alt="Zizu. En producción, delivery. 4 pantallas y un mismo pedido, en vivo." width="360"></a>
+<a href="#kontaktu"><img src="assets/card-kontaktu-es.webp" alt="Kontaktu.ai. Entregado, startup española. 18 tools que un agente de IA puede pedir." width="360"></a>
+<a href="#tomanota"><img src="assets/card-tomanota-es.webp" alt="TomaNota. En producción, producto propio. 0 precios puestos por la IA: los calcula el servidor." width="360"></a>
+<a href="#tasador-rag"><img src="assets/card-tasador-es.webp" alt="Tasador. Código público, datos reales. 1 a 2 minutos por tasación, en vez de una hora o más." width="360"></a>
 </p>
 
 ---

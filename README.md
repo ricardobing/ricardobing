@@ -24,11 +24,11 @@ I build systems that take manual work off a business: inquiries that arrive alre
 ## Featured work
 
 <p align="center">
-<a href="#lexinton-crm"><img src="assets/card-crm.webp" alt="CRM Lexinton. Live, real estate agency. 3,500+ inquiries with no manual entry." width="410"></a>
-<a href="#zizu"><img src="assets/card-zizu.webp" alt="Zizu. Live, delivery platform. 4 screens, one order updating live." width="410"></a>
-<a href="#kontaktu"><img src="assets/card-kontaktu.webp" alt="Kontaktu.ai. Delivered, Spanish startup. 18 tools an AI agent can ask for." width="410"></a>
-<a href="#tomanota"><img src="assets/card-tomanota.webp" alt="TomaNota. Live, own product. 0 prices made up by the AI: the server sets them." width="410"></a>
-<a href="#tasador-rag"><img src="assets/card-tasador.webp" alt="Tasador. Public code, real data. 1 to 2 minutes per valuation, instead of an hour or more." width="410"></a>
+<a href="#lexinton-crm"><img src="assets/card-crm.webp" alt="CRM Lexinton. Live, real estate agency. 3,500+ inquiries with no manual entry." width="360"></a>
+<a href="#zizu"><img src="assets/card-zizu.webp" alt="Zizu. Live, delivery platform. 4 screens, one order updating live." width="360"></a>
+<a href="#kontaktu"><img src="assets/card-kontaktu.webp" alt="Kontaktu.ai. Delivered, Spanish startup. 18 tools an AI agent can ask for." width="360"></a>
+<a href="#tomanota"><img src="assets/card-tomanota.webp" alt="TomaNota. Live, own product. 0 prices made up by the AI: the server sets them." width="360"></a>
+<a href="#tasador-rag"><img src="assets/card-tasador.webp" alt="Tasador. Public code, real data. 1 to 2 minutes per valuation, instead of an hour or more." width="360"></a>
 </p>
 
 ---
