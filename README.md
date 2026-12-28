@@ -29,10 +29,15 @@ I design and build complete systems, from the database schema to the production 
   </tr>
   <tr>
     <td width="50%">
-      <a href="#tomanota"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tomanota-dark.svg"><img src="assets/card-tomanota-light.svg" alt="TomaNota — own product, live at tomanota.lat. AI WhatsApp assistant with 8 tools, 900+ tests, 1,203 simulated conversations." width="100%"></picture></a>
+      <a href="#kontaktu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kontaktu-dark.svg"><img src="assets/card-kontaktu-light.svg" alt="Kontaktu.ai — Spanish startup, specification and database delivered. 18 tools for voice and WhatsApp agents, 1,389 scenarios for the AI layer, 81 ms to load a call's context." width="100%"></picture></a>
     </td>
     <td width="50%">
-      <a href="#tasador-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tasador-dark.svg"><img src="assets/card-tasador-light.svg" alt="Tasador RAG — public code, verified with real data. 11-node LangGraph agent, retriever chosen over 113 queries, 547 tests." width="100%"></picture></a>
+      <a href="#tomanota"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tomanota-dark.svg"><img src="assets/card-tomanota-light.svg" alt="TomaNota — own product, live at tomanota.lat. AI WhatsApp assistant with 8 tools, 900+ tests, 1,203 simulated conversations." width="100%"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="#tasador-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tasador-dark.svg"><img src="assets/card-tasador-light.svg" alt="Tasador RAG — public code, verified with real data. 11-node LangGraph agent, retriever chosen over 113 queries, 547 tests." width="50%"></picture></a>
     </td>
   </tr>
 </table>
@@ -79,6 +84,27 @@ In small cities, shops take orders by phone and WhatsApp, with no platform to co
 > **152 E2E + 57 unit tests on every change, against a production-identical environment · 118 versioned migrations · 4 stages delivered and billed**
 
 `React 18` `Vite` `TypeScript` `Supabase (PostgreSQL · RLS · Realtime · Edge Functions · pg_cron)` `Mercado Pago` `TanStack Query` `Zustand` `Playwright` `GitHub Actions` `Vercel`
+
+---
+
+<a id="kontaktu"></a>
+## Kontaktu.ai · the foundation for AI agents that answer calls and WhatsApp
+
+**Spanish startup, AI agents for real estate agencies · Specification and database delivered** · [Case study](https://ricardobrossard.com/en/projects/kontaktu/) · [One call, step by step](https://ricardobrossard.com/en/blog/what-your-system-needs-for-ai-agents/)
+
+<img src="assets/kontaktu-case.gif" alt="One call to a real estate agency, from the inside: Nora asks to see an apartment, the agent asks the system, which says it was reserved that afternoon; the agent offers another one and books the viewing; when the call ends, another AI finds that the agent said utilities were included when the record doesn't say so, and a person decides what to fix" width="100%">
+
+An AI agent can sound perfect on the phone and still book a viewing for an apartment that's already taken. Kontaktu.ai already has voice and WhatsApp agents in production, and planned a new version where the agents and the agency's team work in the same system. I defined what an agent can do on its own, what it can see, when a person takes over and how to tell whether it did a good job, and I built the database underneath. The voice and the AI engine belong to another developer.
+
+- **The agent asks, the system decides.** A catalog of 18 tools, agreed with the developer of the AI engine. Every request is applied, or rejected with the reason, so the agent can offer something else.
+- **Every conversation gets reviewed.** When it ends, another AI acts as the judge: whether it solved the request, made anything up or should have handed off. A person decides what to fix, and the case stays as a test.
+- **Every detail keeps its source.** The customer said it, the AI inferred it or a person entered it. The database rejects a detail with no source, and earlier values are kept.
+- **No agency sees another one's data.** PostgreSQL enforces it with Row Level Security: if the code misses a filter, the query still returns only that agency's rows.
+- **Security that doesn't keep a caller waiting.** With 4.7 GB of data, loading the context for a call took 568 ms. I found the cause in how the security rules were evaluated and brought it down to 81 ms.
+
+> **2,732 requirements · 6,782 scenarios, 1,389 of them for the AI layer · 186-table data model · about 1,270 database tests**
+
+`PostgreSQL (RLS · PL/pgSQL)` `tool calling` `evals · LLM-as-judge` `MCP` `OpenSpec` `XState` `Node.js` `TypeScript`
 
 ---
 
@@ -189,6 +215,6 @@ Technical decisions from these projects, written for business owners and enginee
 Soy ingeniero en sistemas (UTN) y trabajo en inteligencia artificial aplicada, automatización e integraciones. Diseño, construyo y mantengo sistemas de punta a punta para negocios de cualquier rubro, en trato directo con el dueño. Con la IA tengo una regla: interpreta y conversa, pero los números los calcula el código.
 
 - [Servicios](https://ricardobrossard.com/): agentes de IA, integraciones y automatización, aplicaciones a medida y mantenimiento.
-- [Proyectos](https://ricardobrossard.com/proyectos/): CRM Lexinton, Zizu, TomaNota y Tasador, cada uno con su caso completo.
+- [Proyectos](https://ricardobrossard.com/proyectos/): CRM Lexinton, Zizu, Kontaktu.ai, TomaNota y Tasador, cada uno con su caso completo.
 - [Blog](https://ricardobrossard.com/blog/): decisiones técnicas de esos proyectos, contadas para dueños de negocio.
 - [Portfolio](https://ricardobrossard.com/portfolio/) · [Sobre mí](https://ricardobrossard.com/sobre-mi/) · [CV en español (PDF)](https://ricardobrossard.com/cv/Ricardo-Brossard-CV-ES.pdf)
