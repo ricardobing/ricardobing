@@ -1,5 +1,5 @@
-# Keeps the "Writing" list in README.md up to date with the latest English articles
-# from https://ricardobrossard.com/en/rss.xml (between the BLOG-POST-LIST markers).
+# Keeps the article lists in README.md (English) and README.es.md (Spanish) up to date
+# from the RSS feeds of https://ricardobrossard.com (between the BLOG-POST-LIST markers).
 name: Latest articles
 
 on:
@@ -21,5 +21,14 @@ jobs:
           max_post_count: 6
           template: '$newline- [$title]($url)'
           commit_message: 'Update the latest articles from the blog'
+          committer_username: 'Ricardo Brossard'
+          committer_email: 'ricardobingeniero@gmail.com'
+      - uses: gautamkrishnar/blog-post-workflow@f177491c77670f150ab4e9b9890254d8eba4164b # 1.9.7
+        with:
+          feed_list: 'https://ricardobrossard.com/rss.xml'
+          readme_path: './README.es.md'
+          max_post_count: 6
+          template: '$newline- [$title]($url)'
+          commit_message: 'Update the latest articles from the blog (Spanish)'
           committer_username: 'Ricardo Brossard'
           committer_email: 'ricardobingeniero@gmail.com'
