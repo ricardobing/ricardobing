@@ -205,12 +205,12 @@ Tasar una propiedad a mano lleva una hora o más de comparar avisos, sin que que
 Decisiones técnicas de estos proyectos, contadas para dueños de negocio y para técnicos:
 
 <!-- BLOG-POST-LIST:START -->
+- [Cómo enviar mensajes masivos por WhatsApp sin quemar tu número](https://ricardobrossard.com/blog/mensajes-masivos-whatsapp-sin-quemar-tu-numero/)
 - [Qué necesita tu sistema para que un agente de IA atienda llamadas y WhatsApp](https://ricardobrossard.com/blog/sistema-preparado-para-agentes-de-ia/)
 - [Lo que más se pide no es pizza: las dos primeras semanas de una app de delivery](https://ricardobrossard.com/blog/delivery-primeras-dos-semanas/)
 - [Seis canales, cero carga manual: así entran solas las consultas de una inmobiliaria](https://ricardobrossard.com/blog/seis-canales-cero-carga-manual/)
 - [Una IA que elige en vez de escribir: de 3 segundos a medio segundo con Jev](https://ricardobrossard.com/blog/una-ia-que-elige-en-vez-de-escribir/)
-- [Agentes de IA que no inventan números: dónde termina el modelo y empieza el código](https://ricardobrossard.com/blog/ia-que-no-inventa-numeros/)
-- [WhatsApp oficial dentro de tu sistema: bandeja compartida y seguimientos que se frenan solos](https://ricardobrossard.com/blog/whatsapp-oficial-en-tu-sistema/)<!-- BLOG-POST-LIST:END -->
+- [Agentes de IA que no inventan números: dónde termina el modelo y empieza el código](https://ricardobrossard.com/blog/ia-que-no-inventa-numeros/)<!-- BLOG-POST-LIST:END -->
 
 [Todos los artículos](https://ricardobrossard.com/blog/) · [RSS](https://ricardobrossard.com/rss.xml)
 
